@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Анкета опекуна — Приют «Верный друг»</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body class="page">
+
+<header class="header page__header">
+    <div class="header__container">
+        <h1 class="header__title">Приют для животных «Верный друг»</h1>
+
+        <nav class="nav header__nav" aria-label="Основная навигация">
+            <ul class="nav__list">
+                <li class="nav__item"><a class="nav__link" href="index.html">Главная</a></li>
+                <li class="nav__item"><a class="nav__link" href="catalog.html">Питомцы</a></li>
+                <li class="nav__item"><a class="nav__link" href="detail.html">Карточка питомца</a></li>
+                <li class="nav__item"><a class="nav__link" href="collection.html">Хочу забрать</a></li>
+                <li class="nav__item"><a class="nav__link nav__link_active" href="checkout.html" aria-current="page">Анкета опекуна</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<a class="donate-btn page__donate-btn" href="checkout.html" aria-label="Помочь приюту: перейти к анкете и помощи">
+    <span class="donate-btn__icon" aria-hidden="true">&#10084;</span>
+    <span class="donate-btn__text">Помочь приюту</span>
+</a>
+
+<main class="main page__main">
+
+    <section class="section main__section">
+        <h2 class="section__title">Анкета опекуна</h2>
+        <p class="section__text">Заполните форму, чтобы забрать питомца. Поля со звёздочкой (*) обязательные.</p>
+
+        <form class="form section__form" action="#" method="post">
+
+            <fieldset class="form__fieldset">
+                <legend class="form__legend">Контактные данные</legend>
+
+                <div class="form__row">
+                    <label class="form__label" for="fio">ФИО *</label>
+                    <input class="form__input" type="text" id="fio" name="fio" required minlength="3" maxlength="100">
+                </div>
+
+                <div class="form__row">
+                    <label class="form__label" for="tel">Телефон *</label>
+                    <input class="form__input" type="tel" id="tel" name="telefon" required
+                           pattern="\+7[0-9]{10}" placeholder="+79991234567">
+                </div>
+
+                <div class="form__row">
+                    <label class="form__label" for="mail">Email *</label>
+                    <input class="form__input" type="email" id="mail" name="email" required>
+                </div>
+            </fieldset>
+
+            <fieldset class="form__fieldset">
+                <legend class="form__legend">Условия содержания</legend>
+
+                <div class="form__row" role="radiogroup" aria-labelledby="housing-label">
+                    <span class="form__label" id="housing-label">Наличие своей жилплощади *</span>
+
+                    <div class="form__radio-group">
+                        <label class="form__radio-item" for="svoe">
+                            <input class="form__radio" type="radio" id="svoe" name="jilye" value="svoe" required>
+                            <span>Своё жильё</span>
+                        </label>
+
+                        <label class="form__radio-item" for="arenda">
+                            <input class="form__radio" type="radio" id="arenda" name="jilye" value="arenda">
+                            <span>Арендованное</span>
+                        </label>
+
+                        <label class="form__radio-item" for="net">
+                            <input class="form__radio" type="radio" id="net" name="jilye" value="net">
+                            <span>Нет постоянного</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form__row">
+                    <label class="form__label" for="jivotnye">Есть ли другие животные?</label>
+                    <select class="form__select" id="jivotnye" name="drugie_jivotnye">
+                        <option value="net">Нет</option>
+                        <option value="koshka">Есть кошка</option>
+                        <option value="sobaka">Есть собака</option>
+                        <option value="oba">И кошка и собака</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <fieldset class="form__fieldset">
+                <legend class="form__legend">Опыт и пожелания</legend>
+
+                <div class="form__row">
+                    <label class="form__label" for="opyt">Опишите ваш опыт содержания животных *</label>
+                    <textarea class="form__textarea" id="opyt" name="opyt" rows="5" required minlength="20"
+                              placeholder="Lorem ipsum dolor sit amet..."></textarea>
+                </div>
+
+                <div class="form__row">
+                    <label class="form__label" for="pitomec">Какого питомца хотите?</label>
+                    <select class="form__select" id="pitomec" name="pitomec">
+                        <option value="1">Мурка (кошка)</option>
+                        <option value="3">Муся (кошка)</option>
+                        <option value="4">Рыжик (кошка)</option>
+                        <option value="5">Соня (кошка)</option>
+                        <option value="6">Кузя (кошка)</option>
+                        <option value="7">Буся (кошка)</option>
+                        <option value="8">Рекс (собака)</option>
+                        <option value="10">Боня (собака)</option>
+                        <option value="11">Арчи (собака)</option>
+                        <option value="12">Найда (собака)</option>
+                        <option value="13">Джек (собака)</option>
+                        <option value="14">Альма (собака)</option>
+                        <option value="15">Шарик (собака)</option>
+                    </select>
+                </div>
+
+                <div class="form__row">
+                    <label class="form__label" for="data">Дата визита в приют</label>
+                    <input class="form__input" type="date" id="data" name="data_vizita" min="2026-01-01">
+                </div>
+
+                <div class="form__row">
+                    <label class="form__checkbox-item" for="soglasie">
+                        <input class="form__checkbox" type="checkbox" id="soglasie" name="soglasie" required>
+                        <span>Я согласен(на) с правилами приюта и обработкой персональных данных *</span>
+                    </label>
+                </div>
+            </fieldset>
+
+            <div class="form__buttons">
+                <button class="button button_primary" type="submit">Отправить анкету</button>
+                <button class="button button_secondary" type="reset">Очистить</button>
+            </div>
+
+        </form>
+    </section>
+
+</main>
+
+<aside class="aside page__aside" aria-label="Порядок рассмотрения анкеты">
+    <h3 class="aside__title">Что дальше?</h3>
+    <p class="aside__text">
+        После отправки анкеты с вами свяжется куратор в течение двух рабочих дней.
+        Решение принимается после личного знакомства с животным.
+    </p>
+</aside>
+
+<footer class="footer page__footer">
+    <div class="footer__container">
+        <p class="footer__copyright">&copy; <time datetime="2026">2026</time> Приют «Верный друг». Все права защищены.</p>
+        <address class="footer__contacts">
+            Телефон: <a class="footer__link" href="tel:+74951234567">+7 (495) 123-45-67</a><br>
+            Почта: <a class="footer__link" href="mailto:info@verny-drug.ru">info@verny-drug.ru</a>
+        </address>
+    </div>
+</footer>
+
+</body>
+</html>

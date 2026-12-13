@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Хочу забрать — Приют «Верный друг»</title>
+    <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js" defer></script>
+  </head>
+  <body class="page">
+    <header class="header page__header">
+      <div class="header__container">
+        <h1 class="header__title">Приют для животных «Верный друг»</h1>
+
+        <nav class="nav header__nav" aria-label="Основная навигация">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a class="nav__link" href="index.html">Главная</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="catalog.html">Питомцы</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="detail.html">Карточка питомца</a>
+            </li>
+            <li class="nav__item">
+              <a
+                class="nav__link nav__link_active"
+                href="collection.html"
+                aria-current="page"
+                >Хочу забрать</a
+              >
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="checkout.html">Анкета опекуна</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <a
+      class="donate-btn page__donate-btn"
+      href="checkout.html"
+      aria-label="Помочь приюту: перейти к анкете и помощи"
+    >
+      <span class="donate-btn__icon" aria-hidden="true">&#10084;</span>
+      <span class="donate-btn__text">Помочь приюту</span>
+    </a>
+
+    <main class="main page__main">
+      <section class="section main__section">
+        <h2 class="section__title">Список «Хочу забрать»</h2>
+        <p class="section__text">
+          Тут животные, которых вы отметили. Данные для примера.
+        </p>
+
+        <div class="table-wrap">
+          <table class="data-table section__table">
+            <caption class="data-table__caption">
+              Выбранные питомцы
+            </caption>
+            <thead class="data-table__head">
+              <tr class="data-table__row">
+                <th class="data-table__th" scope="col">Вид</th>
+                <th class="data-table__th" scope="col">Кличка</th>
+                <th class="data-table__th" scope="col">Возраст</th>
+                <th class="data-table__th" scope="col">Статус прививок</th>
+              </tr>
+            </thead>
+
+            <tbody class="data-table__body">
+              <tr class="data-table__row">
+                <th
+                  class="data-table__th data-table__th_row"
+                  scope="rowgroup"
+                  rowspan="2"
+                >
+                  Кошки
+                </th>
+                <td class="data-table__td">Мурка</td>
+                <td class="data-table__td">2 года</td>
+                <td class="data-table__td">Полный курс</td>
+              </tr>
+              <tr class="data-table__row">
+                <td class="data-table__td">Барсик</td>
+                <td class="data-table__td">4 года</td>
+                <td class="data-table__td">Полный курс</td>
+              </tr>
+
+              <tr class="data-table__row">
+                <th
+                  class="data-table__th data-table__th_row"
+                  scope="rowgroup"
+                  rowspan="2"
+                >
+                  Собаки
+                </th>
+                <td class="data-table__td">Рекс</td>
+                <td class="data-table__td">3 года</td>
+                <td class="data-table__td">Полный курс</td>
+              </tr>
+              <tr class="data-table__row">
+                <td class="data-table__td">Белка</td>
+                <td class="data-table__td">1 год</td>
+                <td class="data-table__td">Первичная вакцинация</td>
+              </tr>
+            </tbody>
+
+            <tfoot class="data-table__foot">
+              <tr class="data-table__row">
+                <td class="data-table__td data-table__td_footer" colspan="4">
+                  Всего выбрано питомцев: 4
+                </td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </section>
+
+      <section class="section main__section">
+        <h3 class="section__subtitle">Что значит статус прививок?</h3>
+        <p class="section__text">
+          Это состояние вакцинации на момент последнего осмотра ветеринара.
+          <mark class="highlight highlight_done">«Полный курс»</mark> значит все
+          прививки сделаны,
+          <mark class="highlight highlight_pending"
+            >«Первичная вакцинация»</mark
+          >
+          значит нужна ещё ревакцинация.
+        </p>
+      </section>
+    </main>
+
+    <aside class="aside page__aside" aria-label="Памятка по документам">
+      <h2 class="aside__title">Документы</h2>
+      <p class="aside__text">
+        Для оформления договора ответственного содержания понадобится паспорт.
+      </p>
+    </aside>
+
+    <footer class="footer page__footer">
+      <div class="footer__container">
+        <p class="footer__copyright">
+          &copy; <time datetime="2026">2026</time> Приют «Верный друг». Все
+          права защищены.
+        </p>
+        <address class="footer__contacts">
+          Телефон:
+          <a class="footer__link" href="tel:+74951234567">+7 (495) 123-45-67</a
+          ><br />
+          Почта:
+          <a class="footer__link" href="mailto:info@verny-drug.ru"
+            >info@verny-drug.ru</a
+          >
+        </address>
+      </div>
+    </footer>
+  </body>
+</html>

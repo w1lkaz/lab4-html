@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Питомцы — Приют «Верный друг»</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body class="page">
+
+<header class="header page__header">
+    <div class="header__container">
+        <h1 class="header__title">Приют для животных «Верный друг»</h1>
+
+        <nav class="nav header__nav" aria-label="Основная навигация">
+            <ul class="nav__list">
+                <li class="nav__item"><a class="nav__link" href="index.html">Главная</a></li>
+                <li class="nav__item"><a class="nav__link nav__link_active" href="catalog.html" aria-current="page">Питомцы</a></li>
+                <li class="nav__item"><a class="nav__link" href="detail.html">Карточка питомца</a></li>
+                <li class="nav__item"><a class="nav__link" href="collection.html">Хочу забрать</a></li>
+                <li class="nav__item"><a class="nav__link" href="checkout.html">Анкета опекуна</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<a class="donate-btn page__donate-btn" href="checkout.html" aria-label="Помочь приюту: перейти к анкете и помощи">
+    <span class="donate-btn__icon" aria-hidden="true">&#10084;</span>
+    <span class="donate-btn__text">Помочь приюту</span>
+</a>
+
+<main class="main page__main">
+
+    <section class="section main__section">
+        <h2 class="section__title">Наши питомцы</h2>
+        <p class="section__text">Здесь представлены питомцы приюта и животные, которые уже нашли дом.</p>
+
+        <div class="category section__category">
+            <h3 class="category__title">Кошки</h3>
+
+            <div class="pet-grid category__grid" id="cats"></div>
+        </div>
+
+        <div class="category section__category">
+            <h3 class="category__title">Собаки</h3>
+
+            <div class="pet-grid category__grid" id="dogs"></div>
+        </div>
+    </section>
+
+</main>
+
+<aside class="aside page__aside" aria-label="Полезный совет">
+    <h2 class="aside__title">Совет</h2>
+    <p class="aside__text">
+        Перед тем как забрать животное, лучше приехать в приют
+        и познакомиться с ним лично.
+    </p>
+</aside>
+
+<footer class="footer page__footer">
+    <div class="footer__container">
+        <p class="footer__copyright">&copy; <time datetime="2026">2026</time> Приют «Верный друг». Все права защищены.</p>
+        <address class="footer__contacts">
+            Телефон: <a class="footer__link" href="tel:+74951234567">+7 (495) 123-45-67</a><br>
+            Почта: <a class="footer__link" href="mailto:info@verny-drug.ru">info@verny-drug.ru</a>
+        </address>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Мурка — карточка питомца — Приют «Верный друг»</title>
+    <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js" defer></script>
+  </head>
+  <body class="page">
+    <header class="header page__header">
+      <div class="header__container">
+        <h1 class="header__title">Приют для животных «Верный друг»</h1>
+
+        <nav class="nav header__nav" aria-label="Основная навигация">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a class="nav__link" href="index.html">Главная</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="catalog.html">Питомцы</a>
+            </li>
+            <li class="nav__item">
+              <a
+                class="nav__link nav__link_active"
+                href="detail.html"
+                aria-current="page"
+                >Карточка питомца</a
+              >
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="collection.html">Хочу забрать</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="checkout.html">Анкета опекуна</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <a
+      class="donate-btn page__donate-btn"
+      href="checkout.html"
+      aria-label="Помочь приюту: перейти к анкете и помощи"
+    >
+      <span class="donate-btn__icon" aria-hidden="true">&#10084;</span>
+      <span class="donate-btn__text">Помочь приюту</span>
+    </a>
+
+    <main class="main page__main">
+      <article class="pet-profile main__profile">
+        <h2 class="pet-profile__title">Мурка</h2>
+
+        <figure class="pet-profile__figure">
+          <img
+            class="pet-profile__image"
+            src="img/img2.webp"
+            alt="Кошка Мурка, трёхцветная, сидит на подоконнике"
+          />
+          <figcaption class="pet-profile__caption">
+            Мурка, 2 года, трёхцветная кошка
+          </figcaption>
+        </figure>
+
+        <section class="section pet-profile__section">
+          <h3 class="section__subtitle">Описание</h3>
+          <p class="section__text">
+            Мурка, 2 года, трёхцветная кошка Мурка — добрая и контактная кошка.
+            Ей 2 года. Она любит играть с бантиками и спать на мягком пледе.
+            Мурка ищет заботливых хозяев, которые будут её любить и баловать.
+            Если вы хотите подарить дом этой трёхцветной малышке, приходите
+            знакомиться! в <time datetime="2025-03">марте 2025 года</time>. Её
+            нашли в подвале дома. Она быстро привыкла, ходит в лоток, точит
+            когти о когтеточку.
+          </p>
+        </section>
+
+        <section class="section pet-profile__section">
+          <h3 class="section__subtitle">Характеристики</h3>
+          <div class="table-wrap">
+            <table class="data-table section__table">
+              <caption class="data-table__caption">
+                Основные данные о питомце
+              </caption>
+              <thead class="data-table__head">
+                <tr class="data-table__row">
+                  <th class="data-table__th" scope="col">Параметр</th>
+                  <th class="data-table__th" scope="col">Значение</th>
+                </tr>
+              </thead>
+              <tbody class="data-table__body">
+                <tr class="data-table__row">
+                  <th class="data-table__th data-table__th_row" scope="row">
+                    Вид
+                  </th>
+                  <td class="data-table__td">Кошка</td>
+                </tr>
+                <tr class="data-table__row">
+                  <th class="data-table__th data-table__th_row" scope="row">
+                    Возраст
+                  </th>
+                  <td class="data-table__td">2 года</td>
+                </tr>
+                <tr class="data-table__row">
+                  <th class="data-table__th data-table__th_row" scope="row">
+                    Пол
+                  </th>
+                  <td class="data-table__td">Женский</td>
+                </tr>
+                <tr class="data-table__row">
+                  <th class="data-table__th data-table__th_row" scope="row">
+                    Окрас
+                  </th>
+                  <td class="data-table__td">Трёхцветный</td>
+                </tr>
+                <tr class="data-table__row">
+                  <th class="data-table__th data-table__th_row" scope="row">
+                    Вес
+                  </th>
+                  <td class="data-table__td">3,8 кг</td>
+                </tr>
+                <tr class="data-table__row">
+                  <th class="data-table__th data-table__th_row" scope="row">
+                    Стерилизация
+                  </th>
+                  <td class="data-table__td">Да</td>
+                </tr>
+                <tr class="data-table__row">
+                  <th class="data-table__th data-table__th_row" scope="row">
+                    Вакцинация
+                  </th>
+                  <td class="data-table__td">Полный курс</td>
+                </tr>
+                <tr class="data-table__row">
+                  <th class="data-table__th data-table__th_row" scope="row">
+                    Статус
+                  </th>
+                  <td class="data-table__td">Ищет дом</td>
+                </tr>
+              </tbody>
+              <tfoot class="data-table__foot">
+                <tr class="data-table__row">
+                  <td class="data-table__td data-table__td_footer" colspan="2">
+                    Актуально на <time datetime="2026-02-01">01.02.2026</time>
+                  </td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </section>
+
+        <section class="section pet-profile__section">
+          <h3 class="section__subtitle">Ещё фотографии</h3>
+
+          <div class="pet-profile__gallery">
+            <figure class="pet-profile__figure pet-profile__figure_gallery">
+              <img
+                class="pet-profile__image pet-profile__image_thumb"
+                src="img/img5.webp"
+                alt="Мурка играет с игрушечной мышкой"
+              />
+              <figcaption class="pet-profile__caption">
+                Мурка играет с игрушкой
+              </figcaption>
+            </figure>
+
+            <figure class="pet-profile__figure pet-profile__figure_gallery">
+              <img
+                class="pet-profile__image pet-profile__image_thumb"
+                src="img/img6.webp"
+                alt="Мурка спит на кресле, свернувшись клубком"
+              />
+              <figcaption class="pet-profile__caption">
+                Мурка отдыхает на кресле
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="section pet-profile__section">
+          <h3 class="section__subtitle">Хотите забрать?</h3>
+          <div class="pet-profile__actions">
+            <a class="button button_primary" href="checkout.html"
+              >Заполнить анкету опекуна</a
+            >
+            <a class="button button_secondary" href="collection.html"
+              >Добавить в список «Хочу забрать»</a
+            >
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <aside class="aside page__aside" aria-label="Контакты куратора">
+      <h3 class="aside__title">Куратор</h3>
+      <p class="aside__text">Волонтёр Анна</p>
+      <address class="aside__contacts">
+        Телефон:
+        <a class="aside__link" href="tel:+79990001122">+7 (999) 000-11-22</a>
+      </address>
+    </aside>
+
+    <footer class="footer page__footer">
+      <div class="footer__container">
+        <p class="footer__copyright">
+          &copy; <time datetime="2026">2026</time> Приют «Верный друг». Все
+          права защищены.
+        </p>
+        <address class="footer__contacts">
+          Телефон:
+          <a class="footer__link" href="tel:+74951234567">+7 (495) 123-45-67</a
+          ><br />
+          Почта:
+          <a class="footer__link" href="mailto:info@verny-drug.ru"
+            >info@verny-drug.ru</a
+          >
+        </address>
+      </div>
+    </footer>
+  </body>
+</html>
